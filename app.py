@@ -8,7 +8,8 @@ from streamlit_folium import st_folium
 from database import init_db
 
 init_db()
-st.set_page_config(page_title="CleanCity Waste Monitor", layout="wide")
+os.makedirs("uploads", exist_ok=True)
+
 
 menu = st.sidebar.radio("Select Portal", ["Citizen Portal", "Municipal Admin Dashboard"])
 
